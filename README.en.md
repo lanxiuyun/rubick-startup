@@ -7,7 +7,7 @@ Startup Favorites is a Rubick plugin that turns paths and commands into searchab
 ![Startup Favorites interface](docs/images/rubick-startup.png)
 
 - Rubick search keywords: `运行`, `启动`, `start`, `fav`
-- Plugin version: `26.10.13`
+- Plugin version: `26.12.1`
 - Developed and verified with Rubick 4.3.8
 
 ## Install
